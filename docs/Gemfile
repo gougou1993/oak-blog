@@ -5,6 +5,8 @@ gem 'just-the-docs', '~> 0.9'
 gem 'jekyll-feed', '~> 0.17'
 gem 'jekyll-seo-tag', '~> 2.8'
 gem 'jekyll-sitemap', '~> 1.4'
+# 把正文里的相对 .md 链接转换成实际页面地址
+gem 'jekyll-relative-links'
 # Ruby 3.x 起 webrick 不再是默认 gem，本地 jekyll serve 需要它
 gem 'webrick', '~> 1.8'
 # Ruby 3.4 起 bigdecimal 不再是默认 gem，liquid 依赖它

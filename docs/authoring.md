@@ -50,7 +50,7 @@ nav_exclude: true
 
 ## 页面之间互相链接
 
-推荐使用相对 Markdown 链接，Jekyll 会自动转换成正确的线上地址：
+推荐使用相对 Markdown 链接。站点启用了 `jekyll-relative-links` 插件，会自动把 `.md` 链接转换成正确的线上地址：
 
 ```markdown
 [快速开始](quickstart.md)

@@ -51,6 +51,7 @@ docs/
 - `jekyll ~> 4.4`：静态站点生成器本体。
 - `just-the-docs ~> 0.9`：文档主题。
 - `jekyll-feed` / `jekyll-seo-tag` / `jekyll-sitemap`：增强插件。
+- `jekyll-relative-links`：把正文中的相对 `.md` 链接转换成实际页面地址，否则会出现 `href="xxx.md"` 导致 404。
 - `webrick`：Ruby 3.x 起不再是默认 gem，本地 `jekyll serve` 需要显式声明。
 - `bigdecimal`：Ruby 3.4 起不再是默认 gem，Liquid 依赖它，不声明会导致构建失败。
 

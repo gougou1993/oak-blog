@@ -18,6 +18,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-relative-links
 
 # ---- just-the-docs 配置项 ----
 search_enabled: true
