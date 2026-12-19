@@ -19,6 +19,7 @@ layout: default
 | 我想… | 去这里 |
 |---|---|
 | 5 分钟跑起来 | [快速开始](quickstart.md) |
+| 看示例文章 | [文章](blog.md) |
 | 理解目录和配置 | [Jekyll 结构与配置](jekyll-setup.md) |
 | 看懂自动部署 | [GitHub Actions 工作流](github-actions.md) |
 | 配置 Pages 仓库 | [GitHub Pages 部署](github-pages.md) |

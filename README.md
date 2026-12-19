@@ -35,6 +35,7 @@ bundle exec jekyll serve
 | 主题 | 说明 |
 |---|---|
 | [快速开始](docs/quickstart.md) | 本地启动与首次发布 |
+| [文章](docs/blog.md) | 博客文章列表 |
 | [Jekyll 结构与配置](docs/jekyll-setup.md) | 目录、`_config.yml`、Gemfile |
 | [GitHub Actions 工作流](docs/github-actions.md) | 构建与部署流程逐项解释 |
 | [GitHub Pages 部署](docs/github-pages.md) | 仓库设置、地址规则、自定义域名 |
