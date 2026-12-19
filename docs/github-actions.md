@@ -40,11 +40,11 @@ concurrency:
 
 | 步骤 | 作用 |
 |---|---|
-| `actions/checkout@v4` | 拉取仓库代码 |
+| `actions/checkout@v7` | 拉取仓库代码 |
 | `ruby/setup-ruby@v1` | 安装 Ruby 3.4.13，`bundler-cache: true` 会按 `docs/Gemfile.lock` 缓存 gems；`working-directory: docs` 指定依赖目录 |
-| `actions/configure-pages@v5` | 初始化 Pages 环境，供后续部署步骤使用 |
+| `actions/configure-pages@v6` | 初始化 Pages 环境，供后续部署步骤使用 |
 | `bundle exec jekyll build` | 在 `docs` 目录下构建，产物输出到 `../_site`；`JEKYLL_ENV=production` 便于按环境做条件逻辑 |
-| `actions/upload-pages-artifact@v3` | 把 `_site` 打包成 Pages 可识别的 artifact |
+| `actions/upload-pages-artifact@v5` | 把 `_site` 打包成 Pages 可识别的 artifact |
 
 ## deploy job
 
@@ -55,7 +55,7 @@ deploy:
     name: github-pages
     url: ${{ steps.deployment.outputs.page_url }}
   steps:
-    - uses: actions/deploy-pages@v4
+    - uses: actions/deploy-pages@v5
 ```
 
 - `needs: build` 确保构建成功后才发布。
