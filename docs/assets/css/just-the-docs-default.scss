@@ -1,0 +1,17 @@
+---
+---
+{% if site.color_scheme and site.color_scheme != "nil" %}
+  {% assign color_scheme = site.color_scheme %}
+{% else %}
+  {% assign color_scheme = "light" %}
+{% endif %}
+{% include css/just-the-docs.scss.liquid color_scheme=color_scheme %}
+
+/* 项目自定义微调：正文行高略大，提升中文阅读体验 */
+body {
+  line-height: 1.7;
+}
+
+.main-content {
+  max-width: 900px;
+}

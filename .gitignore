@@ -1,0 +1,14 @@
+docs/_site/
+docs/.sass-cache/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+.DS_Store
+
+# 工作流构建产物输出到仓库根目录
+/_site/
+
+# Bundler 本地配置与安装目录
+/.bundle/
+docs/.bundle/
+docs/vendor/
+docs/vendor/bundle/
